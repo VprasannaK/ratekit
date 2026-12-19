@@ -1,0 +1,56 @@
+name: Bug report
+description: Report something that does not work as expected
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: For security vulnerabilities, do not open an issue. See SECURITY.md.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: A minimal code sample helps most.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: RateKit package and version
+    validations:
+      required: true
+  - type: dropdown
+    id: store
+    attributes:
+      label: Storage
+      options:
+        - In-memory
+        - Redis
+        - PostgreSQL
+        - Not applicable
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: .NET version and operating system
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or stack trace
+      description: Remove secrets and connection strings first.
+      render: text

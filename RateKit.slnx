@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/RateKit.Benchmarks/RateKit.Benchmarks.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/RateKit.Http/RateKit.Http.csproj" />
+    <Project Path="src/RateKit.OpenTelemetry/RateKit.OpenTelemetry.csproj" />
+    <Project Path="src/RateKit.PostgreSql/RateKit.PostgreSql.csproj" />
+    <Project Path="src/RateKit.Redis/RateKit.Redis.csproj" />
+    <Project Path="src/RateKit/RateKit.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RateKit.ContractTests/RateKit.ContractTests.csproj" />
+    <Project Path="tests/RateKit.Http.Tests/RateKit.Http.Tests.csproj" />
+    <Project Path="tests/RateKit.Redis.Tests/RateKit.Redis.Tests.csproj" />
+    <Project Path="tests/RateKit.Tests/RateKit.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/RateKit.Redis.PostgreSql.Tests/">
+    <Project Path="tests/RateKit.Redis.PostgreSql.Tests/RateKit.PostgreSql.Tests.csproj" />
+  </Folder>
+</Solution>
